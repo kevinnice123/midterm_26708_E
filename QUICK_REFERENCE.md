@@ -5,7 +5,7 @@
 
 ---
 
-## 1. ERD - 6 TABLES (3 Marks)
+## 1. ERD - 6 TABLES
 
 **Tables:** Province, District, Borrower, BorrowerProfile, Loan, Guarantor
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 2. LOCATION SAVING (2 Marks)
+## 2. LOCATION SAVING
 
 **Province:**
 ```java
@@ -38,7 +38,7 @@ public Province saveProvince(Province province) {
 
 ---
 
-## 3. SORTING & PAGINATION (5 Marks)
+## 3. SORTING & PAGINATION
 
 **Sorting:**
 ```java
@@ -65,7 +65,7 @@ Pageable pageable = PageRequest.of(page, size, sort);
 
 ---
 
-## 4. MANY-TO-MANY (3 Marks)
+## 4. MANY-TO-MANY
 
 **Borrower Entity:**
 ```java
@@ -88,7 +88,7 @@ private List<Borrower> borrowers;
 
 ---
 
-## 5. ONE-TO-MANY (2 Marks)
+## 5. ONE-TO-MANY
 
 **Province (One):**
 ```java
@@ -107,7 +107,7 @@ private Province province;
 
 ---
 
-## 6. ONE-TO-ONE (2 Marks)
+## 6. ONE-TO-ONE
 
 **Borrower:**
 ```java
@@ -126,7 +126,7 @@ private Borrower borrower;
 
 ---
 
-## 7. EXISTBY() METHOD (2 Marks)
+## 7. EXISTBY() METHOD
 
 **Repository:**
 ```java
@@ -141,7 +141,7 @@ boolean existsByProvinceCode(String provinceCode);
 
 ---
 
-## 8. PROVINCE QUERIES (4 Marks)
+## 8. PROVINCE QUERIES
 
 **By Code:**
 ```java
@@ -360,22 +360,6 @@ JOIN provinces p ON d.province_id = p.id;
 -- Check Many-to-Many
 SELECT * FROM borrower_guarantor;
 ```
-
----
-
-## MARKS BREAKDOWN
-
-1. ERD (6 tables) - 3 marks ✅
-2. Location saving - 2 marks ✅
-3. Sorting & Pagination - 5 marks ✅
-4. Many-to-Many - 3 marks ✅
-5. One-to-Many - 2 marks ✅
-6. One-to-One - 2 marks ✅
-7. existBy() - 2 marks ✅
-8. Province queries - 4 marks ✅
-9. Viva-voce - 7 marks
-
-**Total: 30 marks**
 
 ---
 

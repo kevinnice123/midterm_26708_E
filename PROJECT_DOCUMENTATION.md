@@ -13,7 +13,7 @@ A Spring Boot application that manages microloans by tracking borrowers, loan am
 
 ---
 
-## 1. ENTITY RELATIONSHIP DIAGRAM (ERD) - 6 TABLES (3 Marks)
+## 1. ENTITY RELATIONSHIP DIAGRAM (ERD) - 6 TABLES
 
 ### Tables and Relationships:
 
@@ -75,7 +75,7 @@ A Spring Boot application that manages microloans by tracking borrowers, loan am
 
 ---
 
-## 2. IMPLEMENTATION OF SAVING LOCATION (2 Marks)
+## 2. IMPLEMENTATION OF SAVING LOCATION
 
 ### Files: ProvinceService.java, DistrictService.java
 
@@ -113,7 +113,7 @@ public District saveDistrict(District district) {
 
 ---
 
-## 3. SORTING AND PAGINATION (5 Marks)
+## 3. SORTING AND PAGINATION
 
 ### Files: BorrowerService.java, BorrowerRepository.java
 
@@ -177,7 +177,7 @@ public Page<Borrower> getAllBorrowersSortedAndPaginated(int page, int size, Stri
 
 ---
 
-## 4. MANY-TO-MANY RELATIONSHIP (3 Marks)
+## 4. MANY-TO-MANY RELATIONSHIP
 
 ### Files: Borrower.java, Guarantor.java
 
@@ -215,7 +215,7 @@ private List<Borrower> borrowers;
 
 ---
 
-## 5. ONE-TO-MANY RELATIONSHIP (2 Marks)
+## 5. ONE-TO-MANY RELATIONSHIP
 
 ### Files: Province.java, District.java, Borrower.java, Loan.java
 
@@ -263,7 +263,7 @@ private Borrower borrower;
 
 ---
 
-## 6. ONE-TO-ONE RELATIONSHIP (2 Marks)
+## 6. ONE-TO-ONE RELATIONSHIP
 
 ### Files: Borrower.java, BorrowerProfile.java
 
@@ -292,7 +292,7 @@ private Borrower borrower;
 
 ---
 
-## 7. EXISTBY() METHOD (2 Marks)
+## 7. EXISTBY() METHOD
 
 ### Files: ProvinceRepository.java, BorrowerRepository.java
 
@@ -331,7 +331,7 @@ public Province saveProvince(Province province) {
 
 ---
 
-## 8. RETRIEVE USERS BY PROVINCE (4 Marks)
+## 8. RETRIEVE USERS BY PROVINCE
 
 ### Files: BorrowerRepository.java, BorrowerService.java
 

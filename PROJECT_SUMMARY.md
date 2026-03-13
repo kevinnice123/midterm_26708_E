@@ -14,55 +14,55 @@
 
 ### ✅ All Requirements Implemented
 
-#### 1. Entity Relationship Diagram (ERD) - 3 Marks
+#### 1. Entity Relationship Diagram (ERD)
 - ✅ 6 tables created (Province, District, Borrower, BorrowerProfile, Loan, Guarantor)
 - ✅ All relationships clearly defined
 - ✅ ERD documented in ERD_DIAGRAM.md
 - ✅ Logic explained in PROJECT_DOCUMENTATION.md
 
-#### 2. Location Saving - 2 Marks
+#### 2. Location Saving
 - ✅ Province saving implemented
 - ✅ District saving implemented
 - ✅ Relationship handling with foreign keys
 - ✅ Cascade operations configured
 - ✅ Detailed explanation provided
 
-#### 3. Sorting & Pagination - 5 Marks
+#### 3. Sorting & Pagination
 - ✅ Sorting by any field (ascending/descending)
 - ✅ Pagination with page and size parameters
 - ✅ Combined sorting and pagination
 - ✅ Performance benefits explained
 - ✅ Multiple endpoints demonstrating functionality
 
-#### 4. Many-to-Many Relationship - 3 Marks
+#### 4. Many-to-Many Relationship
 - ✅ Borrower ↔ Guarantor relationship
 - ✅ Join table (borrower_guarantor) created
 - ✅ @JoinTable annotation used
 - ✅ Bidirectional mapping implemented
 - ✅ Complete explanation provided
 
-#### 5. One-to-Many Relationship - 2 Marks
+#### 5. One-to-Many Relationship
 - ✅ Province → District
 - ✅ District → Borrower
 - ✅ Borrower → Loan
 - ✅ Foreign keys properly configured
 - ✅ Cascade operations explained
 
-#### 6. One-to-One Relationship - 2 Marks
+#### 6. One-to-One Relationship
 - ✅ Borrower ↔ BorrowerProfile
 - ✅ Unique constraint on foreign key
 - ✅ Bidirectional mapping
 - ✅ Cascade operations configured
 - ✅ Logic explained
 
-#### 7. existBy() Method - 2 Marks
+#### 7. existBy() Method
 - ✅ existsByProvinceCode implemented
 - ✅ existsByNationalId implemented
 - ✅ Used for validation before saving
 - ✅ Query derivation explained
 - ✅ Practical usage demonstrated
 
-#### 8. Province-Based Queries - 4 Marks
+#### 8. Province-Based Queries
 - ✅ Query by province code
 - ✅ Query by province name
 - ✅ Custom JPQL queries
@@ -70,7 +70,7 @@
 - ✅ Navigation logic explained
 - ✅ REST endpoints created
 
-#### 9. Viva-Voce Preparation - 7 Marks
+#### 9. Viva-Voce Preparation
 - ✅ Comprehensive Q&A guide created
 - ✅ All concepts explained
 - ✅ Demonstration plan ready
@@ -304,18 +304,17 @@ src/main/java/rw/auca/microloan/
 
 ## GRADING RUBRIC ALIGNMENT
 
-| Requirement | Marks | Status | Evidence |
-|-------------|-------|--------|----------|
-| ERD with 5+ tables | 3 | ✅ | 6 tables with clear relationships |
-| Location saving | 2 | ✅ | Province & District implementation |
-| Sorting & Pagination | 5 | ✅ | Multiple endpoints with both features |
-| Many-to-Many | 3 | ✅ | Borrower-Guarantor with join table |
-| One-to-Many | 2 | ✅ | Province-District, Borrower-Loan |
-| One-to-One | 2 | ✅ | Borrower-BorrowerProfile |
-| existBy() method | 2 | ✅ | Multiple implementations |
-| Province queries | 4 | ✅ | By code and name with pagination |
-| Viva-voce | 7 | ✅ | Comprehensive preparation |
-| **TOTAL** | **30** | **✅** | **All requirements met** |
+| Requirement | Status | Evidence |
+|-------------|--------|----------|
+| ERD with 5+ tables | ✅ | 6 tables with clear relationships |
+| Location saving | ✅ | Province & District implementation |
+| Sorting & Pagination | ✅ | Multiple endpoints with both features |
+| Many-to-Many | ✅ | Borrower-Guarantor with join table |
+| One-to-Many | ✅ | Province-District, Borrower-Loan |
+| One-to-One | ✅ | Borrower-BorrowerProfile |
+| existBy() method | ✅ | Multiple implementations |
+| Province queries | ✅ | By code and name with pagination |
+| Viva-voce | ✅ | Comprehensive preparation |
 
 ---
 
