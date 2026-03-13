@@ -119,23 +119,6 @@ A Spring Boot application for managing microloans, tracking borrowers, loan amou
 
 ---
 
-## Assessment Coverage
-
-### ✅ Completed Requirements (23/23 marks)
-
-1. **ERD with 6+ tables** (3 marks) - Province, District, Borrower, Loan, Guarantor, BorrowerProfile
-2. **Location saving implementation** (2 marks) - Province and District entities
-3. **Sorting and Pagination** (5 marks) - Implemented on Borrowers and Loans
-4. **Many-to-Many relationship** (3 marks) - Borrower ↔ Guarantor
-5. **One-to-Many relationship** (2 marks) - Province → District, Borrower → Loan
-6. **One-to-One relationship** (2 marks) - Borrower ↔ BorrowerProfile
-7. **existBy() method** (2 marks) - Province existence check
-8. **Province-based queries** (4 marks) - Query by province code and name
-
-**Total: 23 marks + 7 marks Viva-Voce = 30 marks**
-
----
-
 ## API Endpoints Summary
 
 ### Province
