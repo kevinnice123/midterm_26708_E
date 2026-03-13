@@ -321,6 +321,15 @@ The application uses PostgreSQL with the following tables:
 
 ---
 
+## Author Information
+
+**Name:** Niyomugabo Nice Kevin  
+**Student ID:** 26708  
+**Email:** nicekevinniyomugabo@gmail.com  
+**University:** Adventist University of Central Africa  
+
+---
+
 ## License
 
 Academic Project - AUCA 2026
